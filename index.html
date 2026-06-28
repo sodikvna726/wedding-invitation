@@ -1,10 +1,101 @@
 <!DOCTYPE html>
-<html>
+<html lang="uz">
 <head>
-    <title>Mening birinchi saytim</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Murod ❤️ Guluzra</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:linear-gradient(135deg,#fff8f6,#fde8ef,#fffaf5);
+font-family:Arial,sans-serif;
+overflow-x:hidden;
+text-align:center;
+color:#5d3a3a;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+h1{
+font-size:42px;
+margin-bottom:15px;
+animation:fade 2s;
+}
+
+h2{
+font-size:28px;
+margin-bottom:20px;
+color:#b8860b;
+}
+
+p{
+font-size:18px;
+line-height:1.8;
+max-width:700px;
+}
+
+button{
+margin-top:35px;
+padding:15px 35px;
+font-size:18px;
+border:none;
+border-radius:40px;
+background:#d4af37;
+color:white;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+
 </head>
+
 <body>
-    <h1>Assalomu alaykum!</h1>
-    <p>Bu mening birinchi web saytim.</p>
+
+<section class="hero">
+
+<h1>💍 Murod ❤️ Guluzra 💍</h1>
+
+<h2>To'y taklifnomasi</h2>
+
+<p>
+Assalomu alaykum, aziz mehmon!
+Hayotimizning eng baxtli kunida Sizni oramizda ko'rish biz uchun katta quvonchdir.
+Shu munosabat bilan Sizni nikoh to'yimizga chin qalbdan taklif etamiz.
+</p>
+
+<button onclick="alert('Davom etamiz 🌹')">
+Taklifnomani ochish
+</button>
+
+</section>
+
 </body>
 </html>
